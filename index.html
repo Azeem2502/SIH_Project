@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ta">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TN Government Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="particles" id="particles-js"></div>
+
+    <!-- Initial Role Selection Page -->
+    <div id="role-selection" class="page active">
+        <div class="container">
+            <div class="login-card">
+                <div class="logo-wrapper">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/200px-TamilNadu_Logo.svg.png"
+                        alt="Tamil Nadu Government Seal" class="logo">
+                </div>
+                <div class="button-group">
+                    <button class="btn btn-primary" onclick="showLogin('admin')">ADMIN</button>
+                    <button class="btn btn-outline" onclick="showLogin('user')">USER</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- User/Admin Login Page -->
+    <div id="login-page" class="page">
+        <div class="login-container">
+            <div class="left-section">
+                <h1 class="gov-title">GOVERNMENT OF TAMILNADU</h1>
+                <div class="big-logo-wrapper">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/400px-TamilNadu_Logo.svg.png"
+                        alt="Tamil Nadu Government Seal" class="big-logo">
+                </div>
+            </div>
+            <div class="right-section">
+                <div class="form-card">
+                    <h2 class="form-title">LOGIN PAGE</h2>
+                    <div class="form-body">
+                        <div class="input-group">
+                            <input type="text" placeholder="USERNAME" id="username">
+                        </div>
+                        <div class="input-group">
+                            <input type="password" placeholder="PASSWORD" id="password">
+                        </div>
+                        <a href="#" class="forgot-pwd">forgot password?</a>
+                        <button class="btn-submit" onclick="alert('Login Proceeding...')">login</button>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="goBack()">← Back</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        particlesJS('particles-js', {
+            "particles": {
+                "number": { "value": 50 },
+                "color": { "value": "#ffffff" },
+                "opacity": { "value": 0.1 },
+                "size": { "value": 2 },
+                "line_linked": { "enable": true, "opacity": 0.05 },
+                "move": { "enable": true, "speed": 1 }
+            }
+        });
+
+        function showLogin(role) {
+            document.getElementById('role-selection').classList.remove('active');
+            document.getElementById('login-page').classList.add('active');
+            // Change body background for the login page aesthetic
+            document.body.classList.add('login-bg');
+        }
+
+        function goBack() {
+            document.getElementById('login-page').classList.remove('active');
+            document.getElementById('role-selection').classList.add('active');
+            document.body.classList.remove('login-bg');
+        }
+    </script>
+</body>
+
+</html>

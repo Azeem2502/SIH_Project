@@ -1,0 +1,27 @@
+[2026-03-11 09:10:42] ============================================================
+[2026-03-11 09:10:42] 🌾 AGMARKNET DAILY PRICE FETCHER STARTED
+[2026-03-11 09:10:42] 📅 Date: 11 March 2026
+[2026-03-11 09:10:42] ============================================================
+[2026-03-11 09:10:42] 📡 Fetching data from data.gov.in Agmarknet API...
+[2026-03-11 09:11:14] ❌ API Request failed at offset 0: HTTPSConnectionPool(host='api.data.gov.in', port=443): Read timed out. (read timeout=30)
+[2026-03-11 09:11:14] ✅ Total records fetched: 0
+[2026-03-11 09:11:14] ❌ No records fetched. Trying fallback web scrape...
+[2026-03-11 09:11:14] ℹ️  Please check your API key or internet connection.
+[2026-03-11 09:12:08] ============================================================
+[2026-03-11 09:12:08] 🌾 AGMARKNET DAILY PRICE FETCHER STARTED
+[2026-03-11 09:12:08] 📅 Date: 11 March 2026
+[2026-03-11 09:12:08] ============================================================
+[2026-03-11 09:12:08] 📡 Fetching data from data.gov.in Agmarknet API...
+[2026-03-11 09:12:38] ❌ API Request failed at offset 0: HTTPSConnectionPool(host='api.data.gov.in', port=443): Read timed out. (read timeout=30)
+[2026-03-11 09:12:38] ✅ Total records fetched: 0
+[2026-03-11 09:12:38] ❌ API failed or returned 0 records. Using fallback historical excel compilation...
+[2026-03-11 09:12:38] 📡 Compiling data from local excel files (Fallback)...
+[2026-03-11 09:14:13] ✅ Compiled 519857 records from local files.
+[2026-03-11 09:14:19] 📊 Processed 488186 price records for TN vegetables & fruits
+[2026-03-11 09:15:24] ✅ Daily file saved: C:\Users\Tahir\Documents\DOUBLICATE\GOVERNMENT\daily_prices_live.xlsx (488186 rows)
+[2026-03-11 09:16:17] ✅ History file updated: C:\Users\Tahir\Documents\DOUBLICATE\GOVERNMENT\price_history.xlsx (488186 total rows)
+[2026-03-11 09:16:17] ============================================================
+[2026-03-11 09:16:17] ✅ FETCH COMPLETE! Excel files updated successfully.
+[2026-03-11 09:16:17]    - Today's Live: C:\Users\Tahir\Documents\DOUBLICATE\GOVERNMENT\daily_prices_live.xlsx
+[2026-03-11 09:16:17]    - History Log:  C:\Users\Tahir\Documents\DOUBLICATE\GOVERNMENT\price_history.xlsx
+[2026-03-11 09:16:17] ============================================================
